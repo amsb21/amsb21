@@ -1,4 +1,4 @@
-### Hey, I'm Aeldrian 👋
+### Hey, I'm AMSB👋
 
 Computer Engineering student building Python tools, automation bots, and browser games.
 
